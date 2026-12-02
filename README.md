@@ -3,7 +3,7 @@
 A responsive personal portfolio website built with plain HTML, CSS and JavaScript (no frameworks) as part of my **CodeAlpha Frontend Development internship**.
 
 🔗 **Live site:** https://chibudom-portfolio.netlify.app
-📁 **Repository:** [https://github.com/Hope-022/CodeAlpha_Portfolio]
+📁 Repository: [https://github.com/Hope-022/CodeAlpha_Portfolio]
 
 ## About the project
 
@@ -62,4 +62,4 @@ No installation or build step is needed.
 - Using Git with meaningful commits, and deploying with Netlify
 ````
 
-Built by Chibudom Idenyi as part of the CodeAlpha internship program.
+Built by Chibudom Hope Idenyi as part of the CodeAlpha internship program.
